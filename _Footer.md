@@ -1,1 +1,0 @@
-The PillPOPPER app is a simple, easy to read way for people to see a list of their daily pills/prescriptions and communicate with their doctors. The app includes a daily prescription reminder, as well as a description of how and when the user should take it. It also features a quick message system for and questions or advice between the user and their doctor.
