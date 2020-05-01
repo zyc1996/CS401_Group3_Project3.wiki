@@ -1,6 +1,7 @@
 # Code Documentation
 [Our JavaDoc](https://)
 # Scrum Project Docs
+[Scrum Meeting](https://www.youtube.com/watch?v=uQZIyHBK6yY)
 ![](https://i.imgur.com/LRqmCwJ.png)
 # Communications
 Android Studio
