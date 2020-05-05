@@ -14,7 +14,7 @@ The PillPOPPER app is a simple, easy to read way for people to see a list of the
 
 ## External Links:
 
-[Youtube Demonstration Video](https://youtu.be/K5HAyZrZ_QU)||
+[Youtube Demonstration Video](https://youtu.be/K5HAyZrZ_QU) ||
 [Camera function working Update](https://youtu.be/Ds5ixTkKJTs)
 
 [Scrum Meeting](https://www.youtube.com/watch?v=uQZIyHBK6yY)
