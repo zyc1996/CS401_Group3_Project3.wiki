@@ -1,5 +1,7 @@
+# State of System
+
+The app in its current state can save prescriptions for users, manage patient and doctor users, and maintain data consistency using Google Firebase. We met many of the goals for the features of our app, such as handling and storing accounts, login and authentication, adding and editing prescriptions for users, separation between Doctor and Patient users, and editing and saving data for profiles. Some of the stretch goals for our project, such as a messaging system between the patients and doctors, and taking pictures to save for your profile picture, did not make it into the final version of the app. The code to take pictures however is completed in one of our branches, but due to merge issues we could not fit it into our master branch.
+
 # Design Document
 
 [Project Design Document](images/CS401_Project3_Design_Document.pdf)
-
-# State of System
