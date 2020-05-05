@@ -3,7 +3,7 @@ The app in its current state can save prescriptions for users, manage patient an
 
 
 # Testing
-Code was tested for every java class function and for communication between the app and the database.
+Code was tested for every java class function and for communication between the app and the database. Firebase emulation would have been required for testing some of the database connectivity functions, but that was unable to be completed within the timeframe.
 ![](https://i.imgur.com/j1dKFTv.png)
 # Work
 Login Screen
