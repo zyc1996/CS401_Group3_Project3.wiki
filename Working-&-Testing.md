@@ -4,7 +4,8 @@ The app in its current state can save prescriptions for users, manage patient an
 # Testing
 Code was tested for every java class function and for communication between the app and the database.
 ![](https://i.imgur.com/j1dKFTv.png)
-# Work
+
+# Working Screenshots
 
 # Database
 Before adding new prescription
