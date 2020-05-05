@@ -15,3 +15,5 @@ The PillPOPPER app is a simple, easy to read way for people to see a list of the
 ## External Links:
 
 [Youtube Demonstration Video](https://youtu.be/K5HAyZrZ_QU)
+
+[Our JavaDoc Site](http://csweb01.csueastbay.edu/~ui2675/CS%20401/Project3JavaDoc/docs/)
