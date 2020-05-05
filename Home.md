@@ -11,3 +11,7 @@ The PillPOPPER app is a simple, easy to read way for people to see a list of the
 [Documentation](https://github.com/zyc1996/CS401_Group3_Project3/wiki/Documentation)
 
 [Working and Testing](https://github.com/zyc1996/CS401_Group3_Project3/wiki/Working-&-Testing)
+
+## External Links:
+
+[Youtube Demonstration Video](https://youtu.be/K5HAyZrZ_QU)
