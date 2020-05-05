@@ -16,4 +16,6 @@ The PillPOPPER app is a simple, easy to read way for people to see a list of the
 
 [Youtube Demonstration Video](https://youtu.be/K5HAyZrZ_QU)
 
+[Scrum Meeting](https://www.youtube.com/watch?v=uQZIyHBK6yY)
+
 [Our JavaDoc Site](http://csweb01.csueastbay.edu/~ui2675/CS%20401/Project3JavaDoc/docs/)
