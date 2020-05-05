@@ -1,5 +1,5 @@
 # Code Documentation
-[Our JavaDoc](https://)
+[Our JavaDoc](http://csweb01.csueastbay.edu/~ui2675/CS%20401/Project3JavaDoc/docs/)
 # Scrum Project Docs
 [Scrum Meeting](https://www.youtube.com/watch?v=uQZIyHBK6yY)
 
